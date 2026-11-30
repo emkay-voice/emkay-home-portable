@@ -1,0 +1,182 @@
+# Emkay Home's launchers: what they say, in Emkay's twelve languages.
+# lang|key|text – English is the fallback. {0} is filled in.
+en|hello|Emkay Home – the house's OpenVoiceOS, on this computer
+en|wsl_off|Emkay Home runs in a small Linux inside Windows (WSL), which isn't turned on yet. Windows asks you to allow it – then restart the computer and start Emkay Home again.
+en|wsl_old|This Windows can't run Emkay Home: it needs Windows 11, or Windows 10 with WSL from the Microsoft Store.
+en|net_once|Windows asks once to let phones and tablets on your network reach the house.
+en|making|Making the little Linux for the house – the first time takes a few minutes …
+en|setting_up|Setting up Emkay Home inside it – the first time takes a while:
+en|starting|Starting the house …
+en|running|Emkay Home is running. Open this on a phone or computer on the same network:
+en|awake|Keep this computer on and awake: a sleeping computer is a sleeping house. For a house that is always on, a Raspberry Pi or an old PC is better.
+en|stopped|Emkay Home is stopped.
+en|not_here|Emkay Home isn't set up on this computer yet – start it first.
+en|lima_get|Fetching Lima, the small Linux for Macs (github.com/lima-vm) …
+en|mac_old|Emkay Home needs macOS 13 (Ventura) or newer.
+en|failed|Something went wrong. What happened is in {0}
+en|close|Press Enter to close.
+da|hello|Emkay Home – husets OpenVoiceOS, på denne computer
+da|wsl_off|Emkay Home kører i en lille Linux inde i Windows (WSL), som ikke er slået til endnu. Windows beder dig om lov – genstart så computeren, og start Emkay Home igen.
+da|wsl_old|Denne Windows kan ikke køre Emkay Home: den skal være Windows 11, eller Windows 10 med WSL fra Microsoft Store.
+da|net_once|Windows spørger én gang, om telefoner og tablets på dit netværk må nå huset.
+da|making|Laver den lille Linux til huset – første gang tager det et par minutter …
+da|setting_up|Sætter Emkay Home op inde i den – første gang tager det et stykke tid:
+da|starting|Starter huset …
+da|running|Emkay Home kører. Åbn dette på en telefon eller computer på samme netværk:
+da|awake|Hold computeren tændt og vågen: en computer, der sover, er et hus, der sover. Til et hus, der altid er tændt, er en Raspberry Pi eller en gammel pc bedre.
+da|stopped|Emkay Home er stoppet.
+da|not_here|Emkay Home er ikke sat op på denne computer endnu – start den først.
+da|lima_get|Henter Lima, den lille Linux til Mac (github.com/lima-vm) …
+da|mac_old|Emkay Home kræver macOS 13 (Ventura) eller nyere.
+da|failed|Noget gik galt. Hvad der skete, står i {0}
+da|close|Tryk Enter for at lukke.
+de|hello|Emkay Home – das OpenVoiceOS des Hauses, auf diesem Computer
+de|wsl_off|Emkay Home läuft in einem kleinen Linux in Windows (WSL), das noch nicht eingeschaltet ist. Windows fragt um Erlaubnis – starte dann den Computer neu und starte Emkay Home noch einmal.
+de|wsl_old|Dieses Windows kann Emkay Home nicht ausführen: es braucht Windows 11 oder Windows 10 mit WSL aus dem Microsoft Store.
+de|net_once|Windows fragt einmal, ob Handys und Tablets in deinem Netzwerk das Haus erreichen dürfen.
+de|making|Baue das kleine Linux für das Haus – beim ersten Mal dauert das ein paar Minuten …
+de|setting_up|Richte Emkay Home darin ein – beim ersten Mal dauert das eine Weile:
+de|starting|Starte das Haus …
+de|running|Emkay Home läuft. Öffne das auf einem Handy oder Computer im selben Netzwerk:
+de|awake|Lass diesen Computer an und wach: ein schlafender Computer ist ein schlafendes Haus. Für ein Haus, das immer an ist, ist ein Raspberry Pi oder ein alter PC besser.
+de|stopped|Emkay Home ist gestoppt.
+de|not_here|Emkay Home ist auf diesem Computer noch nicht eingerichtet – starte es zuerst.
+de|lima_get|Hole Lima, das kleine Linux für Macs (github.com/lima-vm) …
+de|mac_old|Emkay Home braucht macOS 13 (Ventura) oder neuer.
+de|failed|Etwas ist schiefgegangen. Was passiert ist, steht in {0}
+de|close|Drück Enter zum Schließen.
+nl|hello|Emkay Home – de OpenVoiceOS van het huis, op deze computer
+nl|wsl_off|Emkay Home draait in een kleine Linux in Windows (WSL), die nog niet aanstaat. Windows vraagt om toestemming – start daarna de computer opnieuw en start Emkay Home nog een keer.
+nl|wsl_old|Deze Windows kan Emkay Home niet draaien: daarvoor is Windows 11 nodig, of Windows 10 met WSL uit de Microsoft Store.
+nl|net_once|Windows vraagt één keer of telefoons en tablets op je netwerk het huis mogen bereiken.
+nl|making|De kleine Linux voor het huis maken – de eerste keer duurt dat een paar minuten …
+nl|setting_up|Emkay Home daarin instellen – de eerste keer duurt dat even:
+nl|starting|Het huis starten …
+nl|running|Emkay Home draait. Open dit op een telefoon of computer op hetzelfde netwerk:
+nl|awake|Laat deze computer aan en wakker: een slapende computer is een slapend huis. Voor een huis dat altijd aan is, is een Raspberry Pi of een oude pc beter.
+nl|stopped|Emkay Home is gestopt.
+nl|not_here|Emkay Home is nog niet ingesteld op deze computer – start het eerst.
+nl|lima_get|Lima ophalen, de kleine Linux voor Macs (github.com/lima-vm) …
+nl|mac_old|Emkay Home heeft macOS 13 (Ventura) of nieuwer nodig.
+nl|failed|Er ging iets mis. Wat er gebeurde staat in {0}
+nl|close|Druk op Enter om te sluiten.
+fr|hello|Emkay Home – l’OpenVoiceOS de la maison, sur cet ordinateur
+fr|wsl_off|Emkay Home tourne dans un petit Linux à l’intérieur de Windows (WSL), qui n’est pas encore activé. Windows te demande l’autorisation – redémarre ensuite l’ordinateur et relance Emkay Home.
+fr|wsl_old|Ce Windows ne peut pas faire tourner Emkay Home : il faut Windows 11, ou Windows 10 avec WSL du Microsoft Store.
+fr|net_once|Windows demande une fois si les téléphones et tablettes de ton réseau peuvent joindre la maison.
+fr|making|Création du petit Linux pour la maison – la première fois prend quelques minutes …
+fr|setting_up|Installation d’Emkay Home à l’intérieur – la première fois prend un moment :
+fr|starting|Démarrage de la maison …
+fr|running|Emkay Home tourne. Ouvre ceci sur un téléphone ou un ordinateur du même réseau :
+fr|awake|Garde cet ordinateur allumé et éveillé : un ordinateur qui dort, c’est une maison qui dort. Pour une maison toujours allumée, un Raspberry Pi ou un vieux PC est mieux.
+fr|stopped|Emkay Home est arrêté.
+fr|not_here|Emkay Home n’est pas encore installé sur cet ordinateur – démarre-le d’abord.
+fr|lima_get|Récupération de Lima, le petit Linux pour Mac (github.com/lima-vm) …
+fr|mac_old|Emkay Home demande macOS 13 (Ventura) ou plus récent.
+fr|failed|Quelque chose s’est mal passé. Les détails sont dans {0}
+fr|close|Appuie sur Entrée pour fermer.
+es|hello|Emkay Home – el OpenVoiceOS de la casa, en este ordenador
+es|wsl_off|Emkay Home funciona en un pequeño Linux dentro de Windows (WSL), que aún no está activado. Windows te pide permiso: después reinicia el ordenador y vuelve a abrir Emkay Home.
+es|wsl_old|Este Windows no puede ejecutar Emkay Home: necesita Windows 11, o Windows 10 con WSL de Microsoft Store.
+es|net_once|Windows pregunta una vez si los móviles y tabletas de tu red pueden llegar a la casa.
+es|making|Creando el pequeño Linux para la casa: la primera vez tarda unos minutos …
+es|setting_up|Instalando Emkay Home dentro: la primera vez tarda un rato:
+es|starting|Arrancando la casa …
+es|running|Emkay Home está en marcha. Abre esto en un móvil u ordenador de la misma red:
+es|awake|Deja este ordenador encendido y despierto: un ordenador dormido es una casa dormida. Para una casa siempre encendida, es mejor una Raspberry Pi o un PC viejo.
+es|stopped|Emkay Home está parado.
+es|not_here|Emkay Home aún no está instalado en este ordenador: arráncalo primero.
+es|lima_get|Descargando Lima, el pequeño Linux para Mac (github.com/lima-vm) …
+es|mac_old|Emkay Home necesita macOS 13 (Ventura) o posterior.
+es|failed|Algo salió mal. Lo que pasó está en {0}
+es|close|Pulsa Intro para cerrar.
+it|hello|Emkay Home – l’OpenVoiceOS della casa, su questo computer
+it|wsl_off|Emkay Home gira in un piccolo Linux dentro Windows (WSL), che non è ancora attivo. Windows ti chiede il permesso: poi riavvia il computer e riapri Emkay Home.
+it|wsl_old|Questo Windows non può eseguire Emkay Home: serve Windows 11, o Windows 10 con WSL dal Microsoft Store.
+it|net_once|Windows chiede una volta se telefoni e tablet della tua rete possono raggiungere la casa.
+it|making|Creo il piccolo Linux per la casa: la prima volta ci vogliono alcuni minuti …
+it|setting_up|Installo Emkay Home al suo interno: la prima volta ci vuole un po’:
+it|starting|Avvio la casa …
+it|running|Emkay Home è in funzione. Apri questo su un telefono o un computer della stessa rete:
+it|awake|Tieni questo computer acceso e sveglio: un computer che dorme è una casa che dorme. Per una casa sempre accesa è meglio un Raspberry Pi o un vecchio PC.
+it|stopped|Emkay Home è fermo.
+it|not_here|Emkay Home non è ancora installato su questo computer: avvialo prima.
+it|lima_get|Scarico Lima, il piccolo Linux per Mac (github.com/lima-vm) …
+it|mac_old|Emkay Home richiede macOS 13 (Ventura) o successivo.
+it|failed|Qualcosa è andato storto. Cosa è successo è in {0}
+it|close|Premi Invio per chiudere.
+pt-br|hello|Emkay Home – o OpenVoiceOS da casa, neste computador
+pt-br|wsl_off|O Emkay Home roda num pequeno Linux dentro do Windows (WSL), que ainda não está ativado. O Windows pede permissão – depois reinicie o computador e abra o Emkay Home de novo.
+pt-br|wsl_old|Este Windows não consegue rodar o Emkay Home: precisa do Windows 11, ou do Windows 10 com o WSL da Microsoft Store.
+pt-br|net_once|O Windows pergunta uma vez se celulares e tablets da sua rede podem chegar à casa.
+pt-br|making|Criando o pequeno Linux para a casa – na primeira vez leva alguns minutos …
+pt-br|setting_up|Instalando o Emkay Home dentro dele – na primeira vez demora um pouco:
+pt-br|starting|Iniciando a casa …
+pt-br|running|O Emkay Home está rodando. Abra isto num celular ou computador da mesma rede:
+pt-br|awake|Deixe este computador ligado e acordado: computador dormindo é casa dormindo. Para uma casa sempre ligada, um Raspberry Pi ou um PC antigo é melhor.
+pt-br|stopped|O Emkay Home está parado.
+pt-br|not_here|O Emkay Home ainda não está instalado neste computador – inicie-o primeiro.
+pt-br|lima_get|Baixando o Lima, o pequeno Linux para Mac (github.com/lima-vm) …
+pt-br|mac_old|O Emkay Home precisa do macOS 13 (Ventura) ou mais novo.
+pt-br|failed|Algo deu errado. O que aconteceu está em {0}
+pt-br|close|Aperte Enter para fechar.
+pt|hello|Emkay Home – o OpenVoiceOS da casa, neste computador
+pt|wsl_off|O Emkay Home corre num pequeno Linux dentro do Windows (WSL), que ainda não está ativado. O Windows pede autorização – depois reinicia o computador e abre o Emkay Home outra vez.
+pt|wsl_old|Este Windows não consegue correr o Emkay Home: precisa do Windows 11, ou do Windows 10 com o WSL da Microsoft Store.
+pt|net_once|O Windows pergunta uma vez se os telemóveis e tablets da tua rede podem chegar à casa.
+pt|making|A criar o pequeno Linux para a casa – da primeira vez demora alguns minutos …
+pt|setting_up|A instalar o Emkay Home lá dentro – da primeira vez demora um pouco:
+pt|starting|A iniciar a casa …
+pt|running|O Emkay Home está a correr. Abre isto num telemóvel ou computador da mesma rede:
+pt|awake|Mantém este computador ligado e acordado: um computador a dormir é uma casa a dormir. Para uma casa sempre ligada, um Raspberry Pi ou um PC antigo é melhor.
+pt|stopped|O Emkay Home está parado.
+pt|not_here|O Emkay Home ainda não está instalado neste computador – inicia-o primeiro.
+pt|lima_get|A descarregar o Lima, o pequeno Linux para Mac (github.com/lima-vm) …
+pt|mac_old|O Emkay Home precisa do macOS 13 (Ventura) ou mais recente.
+pt|failed|Algo correu mal. O que aconteceu está em {0}
+pt|close|Carrega em Enter para fechar.
+ca|hello|Emkay Home – l’OpenVoiceOS de la casa, en aquest ordinador
+ca|wsl_off|L’Emkay Home funciona en un petit Linux dins del Windows (WSL), que encara no està activat. El Windows et demana permís: després reinicia l’ordinador i torna a obrir l’Emkay Home.
+ca|wsl_old|Aquest Windows no pot executar l’Emkay Home: cal el Windows 11, o el Windows 10 amb el WSL de la Microsoft Store.
+ca|net_once|El Windows pregunta un cop si els mòbils i tauletes de la xarxa poden arribar a la casa.
+ca|making|Creant el petit Linux per a la casa: la primera vegada triga uns minuts …
+ca|setting_up|Instal·lant l’Emkay Home a dins: la primera vegada triga una estona:
+ca|starting|Engegant la casa …
+ca|running|L’Emkay Home està en marxa. Obre això en un mòbil o ordinador de la mateixa xarxa:
+ca|awake|Deixa aquest ordinador encès i despert: un ordinador adormit és una casa adormida. Per a una casa sempre encesa, és millor una Raspberry Pi o un PC vell.
+ca|stopped|L’Emkay Home està aturat.
+ca|not_here|L’Emkay Home encara no està instal·lat en aquest ordinador: engega’l primer.
+ca|lima_get|Baixant Lima, el petit Linux per a Mac (github.com/lima-vm) …
+ca|mac_old|L’Emkay Home necessita macOS 13 (Ventura) o posterior.
+ca|failed|Alguna cosa ha anat malament. El que ha passat és a {0}
+ca|close|Prem Retorn per tancar.
+gl|hello|Emkay Home – o OpenVoiceOS da casa, neste ordenador
+gl|wsl_off|O Emkay Home funciona nun pequeno Linux dentro de Windows (WSL), que aínda non está activado. Windows pídeche permiso: despois reinicia o ordenador e volve abrir o Emkay Home.
+gl|wsl_old|Este Windows non pode executar o Emkay Home: precisa Windows 11, ou Windows 10 co WSL da Microsoft Store.
+gl|net_once|Windows pregunta unha vez se os móbiles e tabletas da túa rede poden chegar á casa.
+gl|making|Creando o pequeno Linux para a casa: a primeira vez tarda uns minutos …
+gl|setting_up|Instalando o Emkay Home dentro: a primeira vez tarda un anaco:
+gl|starting|Arrincando a casa …
+gl|running|O Emkay Home está en marcha. Abre isto nun móbil ou ordenador da mesma rede:
+gl|awake|Deixa este ordenador aceso e esperto: un ordenador durmido é unha casa durmida. Para unha casa sempre acesa, é mellor unha Raspberry Pi ou un PC vello.
+gl|stopped|O Emkay Home está parado.
+gl|not_here|O Emkay Home aínda non está instalado neste ordenador: arríncao primeiro.
+gl|lima_get|Descargando Lima, o pequeno Linux para Mac (github.com/lima-vm) …
+gl|mac_old|O Emkay Home precisa macOS 13 (Ventura) ou posterior.
+gl|failed|Algo foi mal. O que pasou está en {0}
+gl|close|Preme Intro para pechar.
+eu|hello|Emkay Home – etxeko OpenVoiceOS, ordenagailu honetan
+eu|wsl_off|Emkay Home Windows barruko Linux txiki batean dabil (WSL), eta oraindik ez dago aktibatuta. Windowsek baimena eskatuko dizu; ondoren berrabiarazi ordenagailua eta ireki berriro Emkay Home.
+eu|wsl_old|Windows honek ezin du Emkay Home exekutatu: Windows 11 behar du, edo Windows 10 Microsoft Storeko WSLarekin.
+eu|net_once|Windowsek behin galdetuko du zure sareko mugikorrek eta tabletek etxera iristerik duten.
+eu|making|Etxerako Linux txikia sortzen: lehen aldian minutu batzuk behar dira …
+eu|setting_up|Emkay Home barruan instalatzen: lehen aldian denbora pixka bat behar da:
+eu|starting|Etxea abiarazten …
+eu|running|Emkay Home martxan dago. Ireki hau sare bereko mugikor edo ordenagailu batean:
+eu|awake|Utzi ordenagailu hau piztuta eta esna: lo dagoen ordenagailua lo dagoen etxea da. Beti piztuta dagoen etxe baterako, hobe da Raspberry Pi bat edo PC zahar bat.
+eu|stopped|Emkay Home geldituta dago.
+eu|not_here|Emkay Home ez dago oraindik ordenagailu honetan instalatuta: abiarazi lehenengo.
+eu|lima_get|Lima deskargatzen, Macerako Linux txikia (github.com/lima-vm) …
+eu|mac_old|Emkay Homek macOS 13 (Ventura) edo berriagoa behar du.
+eu|failed|Zerbait gaizki joan da. Gertatutakoa hemen dago: {0}
+eu|close|Sakatu Enter ixteko.

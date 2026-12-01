@@ -3,6 +3,9 @@
 en|hello|Emkay Home – the house's OpenVoiceOS, on this computer
 en|wsl_off|Emkay Home runs in a small Linux inside Windows (WSL), which isn't turned on yet. Windows asks you to allow it – then restart the computer and start Emkay Home again.
 en|wsl_old|This Windows can't run Emkay Home: it needs Windows 11, or Windows 10 with WSL from the Microsoft Store.
+en|wsl_broken|WSL – the small Linux inside Windows that Emkay Home runs in – is on this PC, but broken. Windows asks you to allow it to be installed again …
+en|wsl_repaired|WSL is installed again. Restart the computer, then start Emkay Home again.
+en|wsl_repair_failed|WSL couldn't be repaired from here. Install WSL from the page that opens now (the .msi for your PC), restart the computer, and start Emkay Home again.
 en|net_once|Windows asks once to let phones and tablets on your network reach the house.
 en|making|Making the little Linux for the house – the first time takes a few minutes …
 en|setting_up|Setting up Emkay Home inside it – the first time takes a while:
@@ -18,6 +21,9 @@ en|close|Press Enter to close.
 da|hello|Emkay Home – husets OpenVoiceOS, på denne computer
 da|wsl_off|Emkay Home kører i en lille Linux inde i Windows (WSL), som ikke er slået til endnu. Windows beder dig om lov – genstart så computeren, og start Emkay Home igen.
 da|wsl_old|Denne Windows kan ikke køre Emkay Home: den skal være Windows 11, eller Windows 10 med WSL fra Microsoft Store.
+da|wsl_broken|WSL – den lille Linux inde i Windows, som Emkay Home kører i – er på denne pc, men den er i stykker. Windows beder om lov til at installere den igen …
+da|wsl_repaired|WSL er installeret igen. Genstart computeren, og start Emkay Home igen.
+da|wsl_repair_failed|WSL kunne ikke repareres herfra. Installer WSL fra siden, der åbner nu (.msi-filen til din pc), genstart computeren, og start Emkay Home igen.
 da|net_once|Windows spørger én gang, om telefoner og tablets på dit netværk må nå huset.
 da|making|Laver den lille Linux til huset – første gang tager det et par minutter …
 da|setting_up|Sætter Emkay Home op inde i den – første gang tager det et stykke tid:
@@ -33,6 +39,9 @@ da|close|Tryk Enter for at lukke.
 de|hello|Emkay Home – das OpenVoiceOS des Hauses, auf diesem Computer
 de|wsl_off|Emkay Home läuft in einem kleinen Linux in Windows (WSL), das noch nicht eingeschaltet ist. Windows fragt um Erlaubnis – starte dann den Computer neu und starte Emkay Home noch einmal.
 de|wsl_old|Dieses Windows kann Emkay Home nicht ausführen: es braucht Windows 11 oder Windows 10 mit WSL aus dem Microsoft Store.
+de|wsl_broken|WSL – das kleine Linux in Windows, in dem Emkay Home läuft – ist auf diesem PC, aber kaputt. Windows fragt um Erlaubnis, es neu zu installieren …
+de|wsl_repaired|WSL ist neu installiert. Starte den Computer neu und dann Emkay Home noch einmal.
+de|wsl_repair_failed|WSL ließ sich von hier nicht reparieren. Installiere WSL von der Seite, die sich jetzt öffnet (die .msi für deinen PC), starte den Computer neu und dann Emkay Home noch einmal.
 de|net_once|Windows fragt einmal, ob Handys und Tablets in deinem Netzwerk das Haus erreichen dürfen.
 de|making|Baue das kleine Linux für das Haus – beim ersten Mal dauert das ein paar Minuten …
 de|setting_up|Richte Emkay Home darin ein – beim ersten Mal dauert das eine Weile:
@@ -48,6 +57,9 @@ de|close|Drück Enter zum Schließen.
 nl|hello|Emkay Home – de OpenVoiceOS van het huis, op deze computer
 nl|wsl_off|Emkay Home draait in een kleine Linux in Windows (WSL), die nog niet aanstaat. Windows vraagt om toestemming – start daarna de computer opnieuw en start Emkay Home nog een keer.
 nl|wsl_old|Deze Windows kan Emkay Home niet draaien: daarvoor is Windows 11 nodig, of Windows 10 met WSL uit de Microsoft Store.
+nl|wsl_broken|WSL – de kleine Linux in Windows waarin Emkay Home draait – staat op deze pc, maar is kapot. Windows vraagt toestemming om het opnieuw te installeren …
+nl|wsl_repaired|WSL is opnieuw geïnstalleerd. Start de computer opnieuw en start Emkay Home nog een keer.
+nl|wsl_repair_failed|WSL kon hier niet worden gerepareerd. Installeer WSL vanaf de pagina die nu opent (de .msi voor je pc), start de computer opnieuw en start Emkay Home nog een keer.
 nl|net_once|Windows vraagt één keer of telefoons en tablets op je netwerk het huis mogen bereiken.
 nl|making|De kleine Linux voor het huis maken – de eerste keer duurt dat een paar minuten …
 nl|setting_up|Emkay Home daarin instellen – de eerste keer duurt dat even:
@@ -63,6 +75,9 @@ nl|close|Druk op Enter om te sluiten.
 fr|hello|Emkay Home – l’OpenVoiceOS de la maison, sur cet ordinateur
 fr|wsl_off|Emkay Home tourne dans un petit Linux à l’intérieur de Windows (WSL), qui n’est pas encore activé. Windows te demande l’autorisation – redémarre ensuite l’ordinateur et relance Emkay Home.
 fr|wsl_old|Ce Windows ne peut pas faire tourner Emkay Home : il faut Windows 11, ou Windows 10 avec WSL du Microsoft Store.
+fr|wsl_broken|WSL – le petit Linux dans Windows où tourne Emkay Home – est sur ce PC, mais cassé. Windows te demande l’autorisation de le réinstaller …
+fr|wsl_repaired|WSL est réinstallé. Redémarre l’ordinateur, puis relance Emkay Home.
+fr|wsl_repair_failed|WSL n’a pas pu être réparé d’ici. Installe WSL depuis la page qui s’ouvre (le .msi pour ton PC), redémarre l’ordinateur et relance Emkay Home.
 fr|net_once|Windows demande une fois si les téléphones et tablettes de ton réseau peuvent joindre la maison.
 fr|making|Création du petit Linux pour la maison – la première fois prend quelques minutes …
 fr|setting_up|Installation d’Emkay Home à l’intérieur – la première fois prend un moment :
@@ -78,6 +93,9 @@ fr|close|Appuie sur Entrée pour fermer.
 es|hello|Emkay Home – el OpenVoiceOS de la casa, en este ordenador
 es|wsl_off|Emkay Home funciona en un pequeño Linux dentro de Windows (WSL), que aún no está activado. Windows te pide permiso: después reinicia el ordenador y vuelve a abrir Emkay Home.
 es|wsl_old|Este Windows no puede ejecutar Emkay Home: necesita Windows 11, o Windows 10 con WSL de Microsoft Store.
+es|wsl_broken|WSL – el pequeño Linux dentro de Windows donde funciona Emkay Home – está en este PC, pero roto. Windows te pide permiso para volver a instalarlo …
+es|wsl_repaired|WSL está instalado de nuevo. Reinicia el ordenador y vuelve a abrir Emkay Home.
+es|wsl_repair_failed|No se pudo reparar WSL desde aquí. Instala WSL desde la página que se abre (el .msi para tu PC), reinicia el ordenador y vuelve a abrir Emkay Home.
 es|net_once|Windows pregunta una vez si los móviles y tabletas de tu red pueden llegar a la casa.
 es|making|Creando el pequeño Linux para la casa: la primera vez tarda unos minutos …
 es|setting_up|Instalando Emkay Home dentro: la primera vez tarda un rato:
@@ -93,6 +111,9 @@ es|close|Pulsa Intro para cerrar.
 it|hello|Emkay Home – l’OpenVoiceOS della casa, su questo computer
 it|wsl_off|Emkay Home gira in un piccolo Linux dentro Windows (WSL), che non è ancora attivo. Windows ti chiede il permesso: poi riavvia il computer e riapri Emkay Home.
 it|wsl_old|Questo Windows non può eseguire Emkay Home: serve Windows 11, o Windows 10 con WSL dal Microsoft Store.
+it|wsl_broken|WSL – il piccolo Linux dentro Windows in cui gira Emkay Home – è su questo PC, ma è rotto. Windows chiede il permesso di reinstallarlo …
+it|wsl_repaired|WSL è stato reinstallato. Riavvia il computer e riapri Emkay Home.
+it|wsl_repair_failed|Non è stato possibile riparare WSL da qui. Installa WSL dalla pagina che si apre (il .msi per il tuo PC), riavvia il computer e riapri Emkay Home.
 it|net_once|Windows chiede una volta se telefoni e tablet della tua rete possono raggiungere la casa.
 it|making|Creo il piccolo Linux per la casa: la prima volta ci vogliono alcuni minuti …
 it|setting_up|Installo Emkay Home al suo interno: la prima volta ci vuole un po’:
@@ -108,6 +129,9 @@ it|close|Premi Invio per chiudere.
 pt-br|hello|Emkay Home – o OpenVoiceOS da casa, neste computador
 pt-br|wsl_off|O Emkay Home roda num pequeno Linux dentro do Windows (WSL), que ainda não está ativado. O Windows pede permissão – depois reinicie o computador e abra o Emkay Home de novo.
 pt-br|wsl_old|Este Windows não consegue rodar o Emkay Home: precisa do Windows 11, ou do Windows 10 com o WSL da Microsoft Store.
+pt-br|wsl_broken|O WSL – o pequeno Linux dentro do Windows onde o Emkay Home roda – está neste PC, mas quebrado. O Windows pede permissão para instalá-lo de novo …
+pt-br|wsl_repaired|O WSL foi instalado de novo. Reinicie o computador e abra o Emkay Home de novo.
+pt-br|wsl_repair_failed|Não foi possível reparar o WSL daqui. Instale o WSL pela página que abre agora (o .msi para o seu PC), reinicie o computador e abra o Emkay Home de novo.
 pt-br|net_once|O Windows pergunta uma vez se celulares e tablets da sua rede podem chegar à casa.
 pt-br|making|Criando o pequeno Linux para a casa – na primeira vez leva alguns minutos …
 pt-br|setting_up|Instalando o Emkay Home dentro dele – na primeira vez demora um pouco:
@@ -123,6 +147,9 @@ pt-br|close|Aperte Enter para fechar.
 pt|hello|Emkay Home – o OpenVoiceOS da casa, neste computador
 pt|wsl_off|O Emkay Home corre num pequeno Linux dentro do Windows (WSL), que ainda não está ativado. O Windows pede autorização – depois reinicia o computador e abre o Emkay Home outra vez.
 pt|wsl_old|Este Windows não consegue correr o Emkay Home: precisa do Windows 11, ou do Windows 10 com o WSL da Microsoft Store.
+pt|wsl_broken|O WSL – o pequeno Linux dentro do Windows onde o Emkay Home corre – está neste PC, mas avariado. O Windows pede autorização para o instalar outra vez …
+pt|wsl_repaired|O WSL foi instalado outra vez. Reinicia o computador e abre o Emkay Home outra vez.
+pt|wsl_repair_failed|Não foi possível reparar o WSL a partir daqui. Instala o WSL a partir da página que abre agora (o .msi para o teu PC), reinicia o computador e abre o Emkay Home outra vez.
 pt|net_once|O Windows pergunta uma vez se os telemóveis e tablets da tua rede podem chegar à casa.
 pt|making|A criar o pequeno Linux para a casa – da primeira vez demora alguns minutos …
 pt|setting_up|A instalar o Emkay Home lá dentro – da primeira vez demora um pouco:
@@ -138,6 +165,9 @@ pt|close|Carrega em Enter para fechar.
 ca|hello|Emkay Home – l’OpenVoiceOS de la casa, en aquest ordinador
 ca|wsl_off|L’Emkay Home funciona en un petit Linux dins del Windows (WSL), que encara no està activat. El Windows et demana permís: després reinicia l’ordinador i torna a obrir l’Emkay Home.
 ca|wsl_old|Aquest Windows no pot executar l’Emkay Home: cal el Windows 11, o el Windows 10 amb el WSL de la Microsoft Store.
+ca|wsl_broken|El WSL – el petit Linux dins del Windows on funciona l’Emkay Home – és en aquest PC, però espatllat. El Windows et demana permís per tornar-lo a instal·lar …
+ca|wsl_repaired|El WSL s’ha tornat a instal·lar. Reinicia l’ordinador i torna a obrir l’Emkay Home.
+ca|wsl_repair_failed|No s’ha pogut reparar el WSL des d’aquí. Instal·la el WSL des de la pàgina que s’obre (el .msi per al teu PC), reinicia l’ordinador i torna a obrir l’Emkay Home.
 ca|net_once|El Windows pregunta un cop si els mòbils i tauletes de la xarxa poden arribar a la casa.
 ca|making|Creant el petit Linux per a la casa: la primera vegada triga uns minuts …
 ca|setting_up|Instal·lant l’Emkay Home a dins: la primera vegada triga una estona:
@@ -153,6 +183,9 @@ ca|close|Prem Retorn per tancar.
 gl|hello|Emkay Home – o OpenVoiceOS da casa, neste ordenador
 gl|wsl_off|O Emkay Home funciona nun pequeno Linux dentro de Windows (WSL), que aínda non está activado. Windows pídeche permiso: despois reinicia o ordenador e volve abrir o Emkay Home.
 gl|wsl_old|Este Windows non pode executar o Emkay Home: precisa Windows 11, ou Windows 10 co WSL da Microsoft Store.
+gl|wsl_broken|O WSL – o pequeno Linux dentro de Windows onde funciona o Emkay Home – está neste PC, pero estragado. Windows pídeche permiso para instalalo de novo …
+gl|wsl_repaired|O WSL volveu instalarse. Reinicia o ordenador e volve abrir o Emkay Home.
+gl|wsl_repair_failed|Non se puido reparar o WSL desde aquí. Instala o WSL desde a páxina que se abre (o .msi para o teu PC), reinicia o ordenador e volve abrir o Emkay Home.
 gl|net_once|Windows pregunta unha vez se os móbiles e tabletas da túa rede poden chegar á casa.
 gl|making|Creando o pequeno Linux para a casa: a primeira vez tarda uns minutos …
 gl|setting_up|Instalando o Emkay Home dentro: a primeira vez tarda un anaco:
@@ -168,6 +201,9 @@ gl|close|Preme Intro para pechar.
 eu|hello|Emkay Home – etxeko OpenVoiceOS, ordenagailu honetan
 eu|wsl_off|Emkay Home Windows barruko Linux txiki batean dabil (WSL), eta oraindik ez dago aktibatuta. Windowsek baimena eskatuko dizu; ondoren berrabiarazi ordenagailua eta ireki berriro Emkay Home.
 eu|wsl_old|Windows honek ezin du Emkay Home exekutatu: Windows 11 behar du, edo Windows 10 Microsoft Storeko WSLarekin.
+eu|wsl_broken|WSL – Emkay Home dabilen Windows barruko Linux txikia – PC honetan dago, baina hondatuta. Windowsek berriro instalatzeko baimena eskatuko dizu …
+eu|wsl_repaired|WSL berriro instalatu da. Berrabiarazi ordenagailua eta ireki berriro Emkay Home.
+eu|wsl_repair_failed|Ezin izan da WSL hemendik konpondu. Instalatu WSL orain irekitzen den orritik (zure PCrako .msi-a), berrabiarazi ordenagailua eta ireki berriro Emkay Home.
 eu|net_once|Windowsek behin galdetuko du zure sareko mugikorrek eta tabletek etxera iristerik duten.
 eu|making|Etxerako Linux txikia sortzen: lehen aldian minutu batzuk behar dira …
 eu|setting_up|Emkay Home barruan instalatzen: lehen aldian denbora pixka bat behar da:

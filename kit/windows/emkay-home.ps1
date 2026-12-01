@@ -16,7 +16,10 @@
 # Every start after that: the distribution is started and kept running by a
 # hidden "sleep infinity", and the house's address is shown and opened.
 param([ValidateSet("start", "stop")][string]$Do = "start")
-$ErrorActionPreference = "Stop"
+# Not "Stop": Windows PowerShell 5.1 turns a program's error output into a
+# terminating error then (wsl.exe writes there), and every program's result
+# is checked here by its exit code anyway.
+$ErrorActionPreference = "Continue"
 [Console]::OutputEncoding = [Text.Encoding]::UTF8
 $env:WSL_UTF8 = "1"                       # wsl.exe lists in UTF-8, not UTF-16
 
@@ -75,9 +78,23 @@ if ($Do -eq "stop") {
 }
 
 # 1. WSL, from the Microsoft Store (wsl --version only answers there)
-& wsl.exe --version *> $null
+function WslVersion { (& wsl.exe --version 2>&1 | Out-String) -replace "`0", "" }
+$ver = WslVersion
 if ($LASTEXITCODE -ne 0) {
     if ([Environment]::OSVersion.Version.Build -lt 19041) { Write-Host ("  " + (Say "wsl_old")); Done 1 }
+    Add-Content -LiteralPath $Log -Value $ver
+    # WSL there but broken ("Wsl/CallMsi/…", "Wsl/Service/…" – the codes are
+    # the same in every language): installed again, from the web, once
+    if ($ver -match 'Wsl/[A-Za-z]') {
+        Write-Host ("  " + (Say "wsl_broken")); Write-Host ""
+        Admin "wsl.exe --update --web-download; wsl.exe --install --no-distribution --web-download" | Out-Null
+        $ver = WslVersion
+        if ($LASTEXITCODE -eq 0) { Write-Host ("  " + (Say "wsl_repaired")); Done }
+        Add-Content -LiteralPath $Log -Value $ver
+        Write-Host ("  " + (Say "wsl_repair_failed")) -ForegroundColor Red
+        Start-Process "https://github.com/microsoft/WSL/releases/latest"
+        Done 1
+    }
     Write-Host ("  " + (Say "wsl_off"))
     Admin "wsl.exe --install --no-distribution" | Out-Null
     Done
